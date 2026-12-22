@@ -7,6 +7,8 @@ from fastapi import Depends, Header, HTTPException
 from app.config import settings
 from app.roles import ROLES
 
+from typing import Annotated
+from fastapi import Depends
 
 @dataclass
 class User:
@@ -19,8 +21,12 @@ def current_user(x_dev_role: str | None = Header(default=None), x_dev_branch: in
     return User(role=x_dev_role, branch_id=x_dev_branch)
 
 def require_roles(*allowed: str):
-    def check(user: User = Depends(current_user)) -> User:
+    def check(
+        user: Annotated[User, Depends(current_user)]
+    ) -> User:
         if user.role not in allowed:
-            raise HTTPException(status_code=403, detail="Role not allowed")
+            raise HTTPException(
+                status_code=403,
+                detail="Role not allowed"
+            )
         return user
-    return check
