@@ -191,9 +191,12 @@ def draw_emp_inc(tr):
     inc = EMED[e] * TF[tr - 1] * np.exp(rng.normal(0, .45, len(tr)))
     return e, inc.round(-2)
 inc_z = lambda inc: np.clip((np.log(inc) - np.log(30000)) / .6, -2, 2)
-mob_pool = np.unique(rng.integers(6000000000, 9999999999, 450000))[:400000]; rng.shuffle(mob_pool); mob_i = [0]
+# Use visibly non-dialable synthetic tokens instead of random real-format phone numbers.
+# This prevents accidental contact with a real subscriber while preserving exact-match/dedup behaviour.
+mob_pool = np.arange(1, 400001); rng.shuffle(mob_pool); mob_i = [0]
 def mobiles(n):
-    r = mob_pool[mob_i[0]:mob_i[0] + n]; mob_i[0] += n; return r.astype(str)
+    r = mob_pool[mob_i[0]:mob_i[0] + n]; mob_i[0] += n
+    return np.array([f'SYNTHETIC-MOBILE-{int(x):06d}' for x in r], dtype=object)
 def names(n): return [f"{a} {b}" for a, b in zip(rng.choice(fn, n), rng.choice(ln, n))]
 def serve_branch(pin_idx, dates):
     out = np.zeros(len(pin_idx), int); d = DPB[pin_idx].copy()

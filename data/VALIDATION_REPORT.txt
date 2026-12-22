@@ -1,0 +1,74 @@
+MERIDIAN SYNTHETIC DATASET – GENERATION AND VALIDATION REPORT
+==========================================================
+
+Generation result: SUCCESS
+Random seed: 2026
+Phone identifiers: non-dialable SYNTHETIC-MOBILE tokens
+CSV tables: 25
+Total rows: 1,893,755
+CSV payload size: 127.4 MiB
+
+TABLE COUNTS
+------------
+appointments                       24,299
+branch_monthly_ops                  1,998
+branches                               60
+campaigns                             264
+competitor_rates                   17,000
+competitors                             8
+copilot_sessions                    2,500
+customer_snapshots                273,628
+customers                          30,454
+eligibility_rules                       6
+employee_skills                     1,538
+employees                             683
+interactions                      247,457
+lead_stage_events                 373,644
+leads                             106,114
+loan_installments                 751,405
+loans                              32,294
+offers                              9,976
+pincode_stats                       1,300
+pincodes                              260
+policy_chunks                          30
+policy_documents                        6
+pricing_grid                           18
+products                                6
+quotes                             18,807
+
+BUILT-IN DIAGNOSTICS FROM THIS GENERATION
+-----------------------------------------
+Non-duplicate lead-to-disbursed rate: 10.8%
+Lead conversion by first response time: <5 min 11.0%; 5-60 min 11.1%;
+  1-4 hours 8.8%; >4 hours 7.0%
+Digital lead median first response: before simulated agent 118 min; after 1.5 min
+Digital lead-to-disbursed: before simulated agent 8.1%; after 11.0%
+Branch lead-to-disbursed: branches under 2 years 7.6%; older 11.3%
+Quote win rate by simulated price gap: NBFC cheaper 77.1%; gap 0-1pp 63.6%;
+  gap 1-2pp 51.5%; gap >2pp 32.0%
+Cross-sell acceptance: control 10.7%; contacted 13.5%
+Segment treatment/control differences: dormant +14.0pp; sure-things -5.6pp; others +1.2pp
+Write-off share by synthetic risk grade: high 5.1%; medium 0.7%; low 0.2%
+
+REFERENTIAL INTEGRITY
+---------------------
+Zero orphan rows reported for the generator's built-in checks:
+loans.customer_id, loans.lead_id, leads.assigned_to, installments.loan_id,
+quotes.lead_id, offers.loan_id, snapshots.customer_id, customers.rm_id,
+leads.duplicate_of.
+
+SCHEMA HEADER CHECK
+-------------------
+All 25 generated CSV headers matched the column names of their corresponding
+CREATE TABLE definitions in the included nbfc_schema.sql.
+
+NOT YET VERIFIED
+---------------
+A live PostgreSQL import, SQL constraint validation, end-to-end API integration,
+model training and dashboard integration were not run here.
+
+INTERPRETATION
+--------------
+All listed patterns are deliberately planted by the generator. They are not
+real-world findings and model scores on this data do not establish production
+accuracy, fairness, credit risk performance or regulatory suitability.
