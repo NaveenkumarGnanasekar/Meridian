@@ -1,0 +1,261 @@
+pincode,city,district,state,city_tier,lat,lon
+100001,Chennai,Chennai,Tamil Nadu,1,13.040344,80.282029
+100002,Chennai,Chennai,Tamil Nadu,1,12.985184,80.339789
+100003,Chennai,Chennai,Tamil Nadu,1,13.111915,80.255398
+100004,Chennai,Chennai,Tamil Nadu,1,13.064403,80.285192
+100005,Chennai,Chennai,Tamil Nadu,1,13.066617,80.258705
+100006,Chennai,Chennai,Tamil Nadu,1,13.116003,80.295735
+100007,Chennai,Chennai,Tamil Nadu,1,13.076794,80.265726
+100008,Chennai,Chennai,Tamil Nadu,1,13.088046,80.239299
+100009,Chennai,Chennai,Tamil Nadu,1,13.059812,80.297413
+100010,Chennai,Chennai,Tamil Nadu,1,13.073476,80.201279
+100011,Chennai,Chennai,Tamil Nadu,1,13.056136,80.302831
+100012,Chennai,Chennai,Tamil Nadu,1,13.068386,80.262563
+100013,Chennai,Chennai,Tamil Nadu,1,13.112092,80.361231
+100014,Chennai,Chennai,Tamil Nadu,1,13.044341,80.33741
+100015,Chennai,Chennai,Tamil Nadu,4,12.772497,80.313744
+100016,Chennai,Chennai,Tamil Nadu,4,12.787618,80.607865
+110001,Coimbatore,Coimbatore,Tamil Nadu,2,11.029187,76.99982
+110002,Coimbatore,Coimbatore,Tamil Nadu,2,10.969006,76.983959
+110003,Coimbatore,Coimbatore,Tamil Nadu,2,10.981835,76.943992
+110004,Coimbatore,Coimbatore,Tamil Nadu,2,11.017729,76.990685
+110005,Coimbatore,Coimbatore,Tamil Nadu,2,11.007155,76.93802
+110006,Coimbatore,Coimbatore,Tamil Nadu,2,10.971096,77.010551
+110007,Coimbatore,Coimbatore,Tamil Nadu,2,11.020788,76.98519
+110008,Coimbatore,Coimbatore,Tamil Nadu,2,11.076422,76.931445
+110009,Coimbatore,Coimbatore,Tamil Nadu,2,11.089581,77.070282
+110010,Coimbatore,Coimbatore,Tamil Nadu,2,11.056644,76.988949
+110011,Coimbatore,Coimbatore,Tamil Nadu,4,10.834045,77.208621
+110012,Coimbatore,Coimbatore,Tamil Nadu,4,10.889327,76.954587
+120001,Erode,Erode,Tamil Nadu,3,11.329835,77.729934
+120002,Erode,Erode,Tamil Nadu,3,11.385083,77.700555
+120003,Erode,Erode,Tamil Nadu,3,11.305511,77.684897
+120004,Erode,Erode,Tamil Nadu,3,11.30611,77.669911
+120005,Erode,Erode,Tamil Nadu,3,11.308047,77.765264
+120006,Erode,Erode,Tamil Nadu,3,11.319234,77.728999
+120007,Erode,Erode,Tamil Nadu,4,11.035777,77.762413
+120008,Erode,Erode,Tamil Nadu,4,10.904805,77.545311
+130001,Tiruppur,Tiruppur,Tamil Nadu,3,11.188909,77.319596
+130002,Tiruppur,Tiruppur,Tamil Nadu,3,11.149199,77.355927
+130003,Tiruppur,Tiruppur,Tamil Nadu,3,11.104645,77.317176
+130004,Tiruppur,Tiruppur,Tamil Nadu,3,11.155042,77.333792
+130005,Tiruppur,Tiruppur,Tamil Nadu,3,11.16346,77.314832
+130006,Tiruppur,Tiruppur,Tamil Nadu,3,11.112007,77.356292
+130007,Tiruppur,Tiruppur,Tamil Nadu,4,11.20329,77.03155
+130008,Tiruppur,Tiruppur,Tamil Nadu,4,10.943984,77.291005
+140001,Salem,Salem,Tamil Nadu,3,11.630121,78.173706
+140002,Salem,Salem,Tamil Nadu,3,11.680581,78.081502
+140003,Salem,Salem,Tamil Nadu,3,11.596816,78.105145
+140004,Salem,Salem,Tamil Nadu,3,11.664104,78.221161
+140005,Salem,Salem,Tamil Nadu,3,11.646618,78.158773
+140006,Salem,Salem,Tamil Nadu,3,11.622791,78.113361
+140007,Salem,Salem,Tamil Nadu,4,11.170693,78.142914
+140008,Salem,Salem,Tamil Nadu,4,11.896804,78.060821
+150001,Madurai,Madurai,Tamil Nadu,2,9.978876,78.126925
+150002,Madurai,Madurai,Tamil Nadu,2,9.928726,78.138104
+150003,Madurai,Madurai,Tamil Nadu,2,9.947058,78.160173
+150004,Madurai,Madurai,Tamil Nadu,2,9.901932,78.039918
+150005,Madurai,Madurai,Tamil Nadu,2,9.934016,78.098591
+150006,Madurai,Madurai,Tamil Nadu,2,9.929049,78.178251
+150007,Madurai,Madurai,Tamil Nadu,2,9.891401,78.146768
+150008,Madurai,Madurai,Tamil Nadu,2,9.963105,78.136126
+150009,Madurai,Madurai,Tamil Nadu,4,10.209627,78.005409
+150010,Madurai,Madurai,Tamil Nadu,4,9.759623,78.379746
+160001,Bengaluru,Bengaluru,Karnataka,1,13.006015,77.659519
+160002,Bengaluru,Bengaluru,Karnataka,1,12.980614,77.671178
+160003,Bengaluru,Bengaluru,Karnataka,1,12.955896,77.536984
+160004,Bengaluru,Bengaluru,Karnataka,1,12.868146,77.53493
+160005,Bengaluru,Bengaluru,Karnataka,1,13.010925,77.516754
+160006,Bengaluru,Bengaluru,Karnataka,1,12.947382,77.695329
+160007,Bengaluru,Bengaluru,Karnataka,1,13.01234,77.679549
+160008,Bengaluru,Bengaluru,Karnataka,1,12.920422,77.467001
+160009,Bengaluru,Bengaluru,Karnataka,1,13.045819,77.519153
+160010,Bengaluru,Bengaluru,Karnataka,1,12.974546,77.600855
+160011,Bengaluru,Bengaluru,Karnataka,1,12.922555,77.667632
+160012,Bengaluru,Bengaluru,Karnataka,1,13.047467,77.617572
+160013,Bengaluru,Bengaluru,Karnataka,1,12.968525,77.599572
+160014,Bengaluru,Bengaluru,Karnataka,1,12.915205,77.578047
+160015,Bengaluru,Bengaluru,Karnataka,4,12.943767,77.376942
+160016,Bengaluru,Bengaluru,Karnataka,4,13.182304,77.23338
+170001,Mysuru,Mysuru,Karnataka,2,12.28413,76.561149
+170002,Mysuru,Mysuru,Karnataka,2,12.317389,76.665991
+170003,Mysuru,Mysuru,Karnataka,2,12.321745,76.742133
+170004,Mysuru,Mysuru,Karnataka,2,12.332893,76.60703
+170005,Mysuru,Mysuru,Karnataka,2,12.393224,76.607789
+170006,Mysuru,Mysuru,Karnataka,2,12.327606,76.666009
+170007,Mysuru,Mysuru,Karnataka,4,12.080069,76.988837
+170008,Mysuru,Mysuru,Karnataka,4,12.388648,76.782739
+180001,Hyderabad,Hyderabad,Telangana,1,17.356213,78.555132
+180002,Hyderabad,Hyderabad,Telangana,1,17.346953,78.401042
+180003,Hyderabad,Hyderabad,Telangana,1,17.461256,78.468664
+180004,Hyderabad,Hyderabad,Telangana,1,17.392169,78.586138
+180005,Hyderabad,Hyderabad,Telangana,1,17.446825,78.521635
+180006,Hyderabad,Hyderabad,Telangana,1,17.443496,78.453625
+180007,Hyderabad,Hyderabad,Telangana,1,17.427654,78.545497
+180008,Hyderabad,Hyderabad,Telangana,1,17.427771,78.479793
+180009,Hyderabad,Hyderabad,Telangana,1,17.202629,78.517865
+180010,Hyderabad,Hyderabad,Telangana,1,17.395744,78.471522
+180011,Hyderabad,Hyderabad,Telangana,1,17.428905,78.503285
+180012,Hyderabad,Hyderabad,Telangana,1,17.400198,78.41582
+180013,Hyderabad,Hyderabad,Telangana,4,17.025169,78.582634
+180014,Hyderabad,Hyderabad,Telangana,4,17.409014,78.524685
+190001,Vijayawada,Vijayawada,Andhra Pradesh,2,16.515819,80.664401
+190002,Vijayawada,Vijayawada,Andhra Pradesh,2,16.511262,80.655522
+190003,Vijayawada,Vijayawada,Andhra Pradesh,2,16.518964,80.682529
+190004,Vijayawada,Vijayawada,Andhra Pradesh,2,16.491986,80.677524
+190005,Vijayawada,Vijayawada,Andhra Pradesh,2,16.532273,80.653689
+190006,Vijayawada,Vijayawada,Andhra Pradesh,2,16.493371,80.66292
+190007,Vijayawada,Vijayawada,Andhra Pradesh,4,16.725993,80.381256
+190008,Vijayawada,Vijayawada,Andhra Pradesh,4,16.525536,80.666186
+200001,Kochi,Kochi,Kerala,2,9.906858,76.248325
+200002,Kochi,Kochi,Kerala,2,9.87571,76.231391
+200003,Kochi,Kochi,Kerala,2,9.876188,76.24842
+200004,Kochi,Kochi,Kerala,2,9.9104,76.251055
+200005,Kochi,Kochi,Kerala,2,9.943015,76.263435
+200006,Kochi,Kochi,Kerala,2,9.904488,76.244734
+200007,Kochi,Kochi,Kerala,2,9.890397,76.263134
+200008,Kochi,Kochi,Kerala,2,9.922508,76.326804
+200009,Kochi,Kochi,Kerala,4,10.313538,76.639475
+200010,Kochi,Kochi,Kerala,4,10.449811,75.965733
+210001,Mumbai,Mumbai,Maharashtra,1,19.103649,72.918053
+210002,Mumbai,Mumbai,Maharashtra,1,19.093811,72.986334
+210003,Mumbai,Mumbai,Maharashtra,1,19.196894,72.928968
+210004,Mumbai,Mumbai,Maharashtra,1,19.102657,72.82388
+210005,Mumbai,Mumbai,Maharashtra,1,19.013982,72.915011
+210006,Mumbai,Mumbai,Maharashtra,1,19.066218,72.813472
+210007,Mumbai,Mumbai,Maharashtra,1,19.063799,72.898
+210008,Mumbai,Mumbai,Maharashtra,1,19.116796,72.874616
+210009,Mumbai,Mumbai,Maharashtra,1,19.056539,72.88031
+210010,Mumbai,Mumbai,Maharashtra,1,19.078649,72.821843
+210011,Mumbai,Mumbai,Maharashtra,1,19.111665,72.989516
+210012,Mumbai,Mumbai,Maharashtra,1,19.11071,72.80759
+210013,Mumbai,Mumbai,Maharashtra,1,19.074725,72.791719
+210014,Mumbai,Mumbai,Maharashtra,1,18.978539,72.912963
+210015,Mumbai,Mumbai,Maharashtra,4,19.089412,72.708222
+210016,Mumbai,Mumbai,Maharashtra,4,18.548138,72.562767
+220001,Pune,Pune,Maharashtra,1,18.52811,73.861595
+220002,Pune,Pune,Maharashtra,1,18.554485,73.93617
+220003,Pune,Pune,Maharashtra,1,18.503037,73.883448
+220004,Pune,Pune,Maharashtra,1,18.51311,73.835173
+220005,Pune,Pune,Maharashtra,1,18.50776,73.908038
+220006,Pune,Pune,Maharashtra,1,18.468579,73.917052
+220007,Pune,Pune,Maharashtra,1,18.593864,73.861787
+220008,Pune,Pune,Maharashtra,1,18.532746,73.78941
+220009,Pune,Pune,Maharashtra,1,18.638027,73.908944
+220010,Pune,Pune,Maharashtra,1,18.528614,73.862872
+220011,Pune,Pune,Maharashtra,4,18.632743,73.697191
+220012,Pune,Pune,Maharashtra,4,18.590815,73.629106
+230001,Nagpur,Nagpur,Maharashtra,2,21.167406,79.066263
+230002,Nagpur,Nagpur,Maharashtra,2,21.181343,79.085787
+230003,Nagpur,Nagpur,Maharashtra,2,21.159406,79.193631
+230004,Nagpur,Nagpur,Maharashtra,2,21.178148,79.099373
+230005,Nagpur,Nagpur,Maharashtra,2,21.151554,79.053629
+230006,Nagpur,Nagpur,Maharashtra,2,21.187948,79.146082
+230007,Nagpur,Nagpur,Maharashtra,4,21.166089,79.509188
+230008,Nagpur,Nagpur,Maharashtra,4,21.121931,78.646736
+240001,Ahmedabad,Ahmedabad,Gujarat,1,22.987338,72.51715
+240002,Ahmedabad,Ahmedabad,Gujarat,1,23.006273,72.601349
+240003,Ahmedabad,Ahmedabad,Gujarat,1,22.973551,72.565988
+240004,Ahmedabad,Ahmedabad,Gujarat,1,23.029968,72.533349
+240005,Ahmedabad,Ahmedabad,Gujarat,1,22.974534,72.574359
+240006,Ahmedabad,Ahmedabad,Gujarat,1,23.063618,72.539839
+240007,Ahmedabad,Ahmedabad,Gujarat,1,22.98243,72.562937
+240008,Ahmedabad,Ahmedabad,Gujarat,1,23.034497,72.542849
+240009,Ahmedabad,Ahmedabad,Gujarat,1,23.003293,72.558437
+240010,Ahmedabad,Ahmedabad,Gujarat,1,22.96571,72.561123
+240011,Ahmedabad,Ahmedabad,Gujarat,4,22.879988,72.965847
+240012,Ahmedabad,Ahmedabad,Gujarat,4,22.890669,72.684278
+250001,Surat,Surat,Gujarat,2,21.183283,72.790869
+250002,Surat,Surat,Gujarat,2,21.126287,72.814408
+250003,Surat,Surat,Gujarat,2,21.19319,72.809937
+250004,Surat,Surat,Gujarat,2,21.147035,72.728492
+250005,Surat,Surat,Gujarat,2,21.156111,72.840937
+250006,Surat,Surat,Gujarat,2,21.185564,72.845022
+250007,Surat,Surat,Gujarat,4,21.088039,72.773211
+250008,Surat,Surat,Gujarat,4,21.378069,72.796072
+260001,Jaipur,Jaipur,Rajasthan,2,26.829393,75.8257
+260002,Jaipur,Jaipur,Rajasthan,2,26.872281,75.838135
+260003,Jaipur,Jaipur,Rajasthan,2,26.969295,75.816685
+260004,Jaipur,Jaipur,Rajasthan,2,26.941644,75.855023
+260005,Jaipur,Jaipur,Rajasthan,2,26.871426,75.798885
+260006,Jaipur,Jaipur,Rajasthan,2,26.918367,75.756151
+260007,Jaipur,Jaipur,Rajasthan,2,26.980413,75.769676
+260008,Jaipur,Jaipur,Rajasthan,2,26.884406,75.79937
+260009,Jaipur,Jaipur,Rajasthan,4,27.167779,75.639738
+260010,Jaipur,Jaipur,Rajasthan,4,26.760108,75.916027
+270001,Delhi,Delhi,Delhi,1,28.538719,77.171371
+270002,Delhi,Delhi,Delhi,1,28.568088,77.188283
+270003,Delhi,Delhi,Delhi,1,28.602887,77.30221
+270004,Delhi,Delhi,Delhi,1,28.655368,77.21112
+270005,Delhi,Delhi,Delhi,1,28.598765,77.253718
+270006,Delhi,Delhi,Delhi,1,28.63142,77.25456
+270007,Delhi,Delhi,Delhi,1,28.679049,77.159591
+270008,Delhi,Delhi,Delhi,1,28.497357,77.20891
+270009,Delhi,Delhi,Delhi,1,28.613973,77.224339
+270010,Delhi,Delhi,Delhi,1,28.580059,77.198369
+270011,Delhi,Delhi,Delhi,1,28.637937,77.240628
+270012,Delhi,Delhi,Delhi,1,28.676549,77.101686
+270013,Delhi,Delhi,Delhi,1,28.527567,77.283097
+270014,Delhi,Delhi,Delhi,1,28.64041,77.249672
+270015,Delhi,Delhi,Delhi,4,28.538791,77.091461
+270016,Delhi,Delhi,Delhi,4,28.659951,76.975053
+280001,Lucknow,Lucknow,Uttar Pradesh,2,26.796444,80.91113
+280002,Lucknow,Lucknow,Uttar Pradesh,2,26.854078,80.972302
+280003,Lucknow,Lucknow,Uttar Pradesh,2,26.907794,80.963014
+280004,Lucknow,Lucknow,Uttar Pradesh,2,26.866538,81.009085
+280005,Lucknow,Lucknow,Uttar Pradesh,2,26.822817,80.916425
+280006,Lucknow,Lucknow,Uttar Pradesh,2,26.831172,80.946632
+280007,Lucknow,Lucknow,Uttar Pradesh,2,26.920813,80.937791
+280008,Lucknow,Lucknow,Uttar Pradesh,2,26.895749,80.933457
+280009,Lucknow,Lucknow,Uttar Pradesh,4,26.972854,81.120329
+280010,Lucknow,Lucknow,Uttar Pradesh,4,26.983238,81.137762
+290001,Kanpur,Kanpur,Uttar Pradesh,3,26.425884,80.380965
+290002,Kanpur,Kanpur,Uttar Pradesh,3,26.484335,80.305434
+290003,Kanpur,Kanpur,Uttar Pradesh,3,26.467702,80.292439
+290004,Kanpur,Kanpur,Uttar Pradesh,3,26.453322,80.289012
+290005,Kanpur,Kanpur,Uttar Pradesh,3,26.475143,80.433753
+290006,Kanpur,Kanpur,Uttar Pradesh,4,26.81771,80.512695
+290007,Kanpur,Kanpur,Uttar Pradesh,4,26.224282,80.425065
+300001,Indore,Indore,Madhya Pradesh,2,22.761459,75.856907
+300002,Indore,Indore,Madhya Pradesh,2,22.724525,75.800698
+300003,Indore,Indore,Madhya Pradesh,2,22.69006,75.795308
+300004,Indore,Indore,Madhya Pradesh,2,22.787006,75.876542
+300005,Indore,Indore,Madhya Pradesh,2,22.745364,75.852906
+300006,Indore,Indore,Madhya Pradesh,2,22.668877,75.866159
+300007,Indore,Indore,Madhya Pradesh,2,22.697723,75.826056
+300008,Indore,Indore,Madhya Pradesh,4,22.733853,75.887455
+300009,Indore,Indore,Madhya Pradesh,4,22.674877,75.666433
+310001,Bhopal,Bhopal,Madhya Pradesh,2,23.225495,77.410221
+310002,Bhopal,Bhopal,Madhya Pradesh,2,23.302787,77.353849
+310003,Bhopal,Bhopal,Madhya Pradesh,2,23.236999,77.404317
+310004,Bhopal,Bhopal,Madhya Pradesh,2,23.254444,77.389253
+310005,Bhopal,Bhopal,Madhya Pradesh,2,23.327498,77.423993
+310006,Bhopal,Bhopal,Madhya Pradesh,4,23.013654,76.939467
+310007,Bhopal,Bhopal,Madhya Pradesh,4,23.216963,77.779867
+320001,Kolkata,Kolkata,West Bengal,1,22.579638,88.2442
+320002,Kolkata,Kolkata,West Bengal,1,22.501153,88.366146
+320003,Kolkata,Kolkata,West Bengal,1,22.623381,88.367054
+320004,Kolkata,Kolkata,West Bengal,1,22.577465,88.41365
+320005,Kolkata,Kolkata,West Bengal,1,22.632813,88.326173
+320006,Kolkata,Kolkata,West Bengal,1,22.591902,88.312131
+320007,Kolkata,Kolkata,West Bengal,1,22.516172,88.389417
+320008,Kolkata,Kolkata,West Bengal,1,22.498828,88.368493
+320009,Kolkata,Kolkata,West Bengal,1,22.58571,88.403064
+320010,Kolkata,Kolkata,West Bengal,1,22.512479,88.379041
+320011,Kolkata,Kolkata,West Bengal,4,22.538643,88.731515
+320012,Kolkata,Kolkata,West Bengal,4,22.384312,88.082495
+330001,Patna,Patna,Bihar,3,25.607508,85.110047
+330002,Patna,Patna,Bihar,3,25.5447,85.171853
+330003,Patna,Patna,Bihar,3,25.605064,85.0311
+330004,Patna,Patna,Bihar,3,25.557766,85.101219
+330005,Patna,Patna,Bihar,3,25.612552,85.19154
+330006,Patna,Patna,Bihar,3,25.662034,85.164714
+330007,Patna,Patna,Bihar,4,25.315997,84.857182
+330008,Patna,Patna,Bihar,4,25.351816,85.262351
+340001,Bhubaneswar,Bhubaneswar,Odisha,2,20.34429,85.752879
+340002,Bhubaneswar,Bhubaneswar,Odisha,2,20.321324,85.852475
+340003,Bhubaneswar,Bhubaneswar,Odisha,2,20.311059,85.933268
+340004,Bhubaneswar,Bhubaneswar,Odisha,2,20.318734,85.821137
+340005,Bhubaneswar,Bhubaneswar,Odisha,2,20.321368,85.800954
+340006,Bhubaneswar,Bhubaneswar,Odisha,4,20.025184,85.925545
+340007,Bhubaneswar,Bhubaneswar,Odisha,4,20.588406,85.761266

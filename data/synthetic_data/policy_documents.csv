@@ -1,0 +1,7 @@
+doc_id,product_id,title,version,status,effective_from,file_path
+1,1,Gold Loan Policy,v1.0,approved,2024-01-01,policies/gold_v1.pdf
+2,2,Personal Loan Policy,v1.0,approved,2024-01-01,policies/personal_v1.pdf
+3,3,Business Loan Policy,v1.0,approved,2024-01-01,policies/business_v1.pdf
+4,4,Two-wheeler Loan Policy,v1.0,approved,2024-01-01,policies/tw_v1.pdf
+5,5,Used Car Loan Policy,v1.0,approved,2024-01-01,policies/car_used_v1.pdf
+6,6,Micro Loan Policy,v1.0,approved,2024-01-01,policies/micro_v1.pdf

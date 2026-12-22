@@ -1,0 +1,7 @@
+rule_id,product_id,rule_name,params,valid_from,valid_to
+1,1,basic_eligibility,"{""min_age"": 21, ""max_age"": 65, ""min_monthly_income"": 10000, ""max_pd_12m"": 0.2}",2024-01-01,
+2,2,basic_eligibility,"{""min_age"": 21, ""max_age"": 65, ""min_monthly_income"": 25000, ""max_pd_12m"": 0.2}",2024-01-01,
+3,3,basic_eligibility,"{""min_age"": 21, ""max_age"": 65, ""min_monthly_income"": 30000, ""max_pd_12m"": 0.2}",2024-01-01,
+4,4,basic_eligibility,"{""min_age"": 21, ""max_age"": 65, ""min_monthly_income"": 15000, ""max_pd_12m"": 0.2}",2024-01-01,
+5,5,basic_eligibility,"{""min_age"": 21, ""max_age"": 65, ""min_monthly_income"": 30000, ""max_pd_12m"": 0.2}",2024-01-01,
+6,6,basic_eligibility,"{""min_age"": 21, ""max_age"": 65, ""min_monthly_income"": 8000, ""max_pd_12m"": 0.2}",2024-01-01,

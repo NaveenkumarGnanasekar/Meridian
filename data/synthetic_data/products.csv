@@ -1,0 +1,7 @@
+product_id,code,name,category,min_amount,max_amount,min_tenure_m,max_tenure_m,is_active
+1,GOLD,Gold Loan,gold,10000,2500000,3,24,True
+2,PERSONAL,Personal Loan,personal,50000,1500000,12,60,True
+3,BUSINESS,Business Loan,business,100000,5000000,12,84,True
+4,TW,Two-wheeler Loan,vehicle,30000,200000,12,48,True
+5,CAR_USED,Used Car Loan,vehicle,100000,1500000,12,72,True
+6,MICRO,Micro Loan,micro,20000,150000,12,36,True

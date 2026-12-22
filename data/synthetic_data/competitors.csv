@@ -1,0 +1,9 @@
+competitor_id,name,competitor_type
+1,Bank A,bank
+2,Bank B,bank
+3,NBFC X,nbfc
+4,NBFC Y,nbfc
+5,NBFC Z,nbfc
+6,Fintech P,fintech
+7,Fintech Q,fintech
+8,Cooperative Bank R,other

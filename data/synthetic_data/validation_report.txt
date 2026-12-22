@@ -1,0 +1,20 @@
+== Planted-pattern checks ==
+Overall lead -> disbursed rate (non-duplicate leads): 11.0%
+Lead->disbursed by first-response time: {'<5 min': 11.3, '5-60 min': 11.0, '1-4 h': 9.0, '>4 h': 6.6}
+Lead->disbursed by source: {'dsa': 9.0, 'referral': 11.9, 'search': 11.3, 'social': 7.9, 'walk_in': 22.8, 'web': 10.3, 'whatsapp': 11.3}
+Digital leads, median first response (min): before agent 120, after agent 1.5
+Digital lead->disbursed: before agent 8.1%, after agent 11.3%
+Lead->disbursed: branches <2 yrs old 7.9% vs older 11.4%
+Anomaly branches [5, 59, 4]: avg monthly lead-sourced disbursement fell [2.0, -43.0, -81.0]% after Mar-2026
+Quote win rate by price gap: {'we are cheaper': 77.8, 'gap 0-1pp': 63.2, 'gap 1-2pp': 50.7, 'gap >2pp': 31.1}
+Cross-sell acceptance: control 10.5% vs contacted 14.0% (n=1032 / 9202)
+  uplift (contacted - control) in dormant (>180d no contact): +14.7 pp
+  uplift (contacted - control) in sure things: -7.3 pp
+  uplift (contacted - control) in others: +2.1 pp
+Written-off share by risk grade: {'high risk': 5.6, 'medium': 0.7, 'low risk': 0.2}
+Leads per pincode vs distance to nearest branch (km bins): {Interval(-1.0, 5.0, closed='right'): 705.0, Interval(5.0, 15.0, closed='right'): 363.0, Interval(15.0, 30.0, closed='right'): 43.0, Interval(30.0, 60.0, closed='right'): 22.0, Interval(60.0, 10000.0, closed='right'): 4.0}
+Leads meeting product income minimum: 83%
+Funnel (all leads 106114): contacted 71198, qualified 41069, appointment 24642, visited 19178, disbursed 11167
+== Referential integrity (orphan rows, expect 0) ==
+{'loans.customer_id': 0, 'loans.lead_id': 0, 'leads.assigned_to': 0, 'installments.loan_id': 0, 'quotes.lead_id': 0, 'offers.loan_id': 0, 'snapshots.customer_id': 0, 'customers.rm_id': 0, 'leads.duplicate_of': 0}
+Mobile duplicates among non-duplicate leads (expect ~returning customers only): 596

@@ -21,9 +21,7 @@ dist/
 build/
 .vite/
 
-# Generated synthetic datasets
-data/synthetic_data/
-*.csv
+
 
 # Machine learning experiments
 mlruns/
