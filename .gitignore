@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+data/synthetic_data/
+*.csv
+mlruns/
+.pytest_cache/
+.ruff_cache/

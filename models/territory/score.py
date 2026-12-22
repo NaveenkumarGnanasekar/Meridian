@@ -1,0 +1,3 @@
+"""Score territory for a date and write to nbfc.predictions (score, rank, top reasons)."""
+
+def run(as_of_date): ...

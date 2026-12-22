@@ -1,0 +1,17 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment: {POSTGRES_USER: meridian, POSTGRES_PASSWORD: meridian, POSTGRES_DB: meridian}
+    ports: ["5432:5432"]
+    volumes: [dbdata:/var/lib/postgresql/data, ./database:/database, ./data:/data]
+  redis:
+    image: redis:7
+    ports: ["6379:6379"]
+  backend:
+    build: ./backend
+    env_file: .env
+    environment: {DATABASE_URL: "postgresql+psycopg://meridian:meridian@db:5432/meridian", REDIS_URL: "redis://redis:6379/0"}
+    ports: ["8000:8000"]
+    depends_on: [db, redis]
+    volumes: [./backend:/app]
+volumes: {dbdata: {}}
