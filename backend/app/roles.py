@@ -11,4 +11,6 @@ DASHBOARDS = {
     "rates": ["officer", "strategy"],
     "executive": ["regional_head", "strategy"],
     "admin": ["admin", "analyst"],
+    "rm": ["crosssell", "value"],
+
 }
