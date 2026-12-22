@@ -1,12 +1,11 @@
+from typing import Annotated
+
 from fastapi import APIRouter, Depends
 
-from app.roles import DASHBOARDS
 from app.security import User, current_user
 
 router = APIRouter(prefix="/auth", tags=["auth"])
 
-@from typing import Annotated
-from fastapi import Depends
 
 @router.get("/me")
 def me(user: Annotated[User, Depends(current_user)]):
