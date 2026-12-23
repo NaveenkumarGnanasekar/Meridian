@@ -1,0 +1,261 @@
+pincode,city,district,state,city_tier,lat,lon,kind,km_from_city_centre
+600062,Chennai,Thiruvallur,Tamil Nadu,1,13.167746,80.129263,urban,18.1
+600053,Chennai,Thiruvallur,Tamil Nadu,1,13.132843,80.161366,urban,13.2
+600041,Chennai,Chennai,Tamil Nadu,1,12.985217,80.262729,urban,10.6
+600066,Chennai,Chennai,Tamil Nadu,1,13.162875,80.203097,urban,11.7
+600030,Chennai,Chennai,Tamil Nadu,1,13.076738,80.225969,urban,4.8
+600077,Chennai,Thiruvallur,Tamil Nadu,1,13.066917,80.104806,urban,18.0
+600122,Chennai,Kanchipuram,Tamil Nadu,1,13.017514,80.104792,urban,19.2
+600078,Chennai,Chennai,Tamil Nadu,1,13.043389,80.206417,urban,8.0
+600021,Chennai,Chennai,Tamil Nadu,1,13.118859,80.285155,urban,4.6
+600019,Chennai,Thiruvallur,Tamil Nadu,1,13.135528,80.253653,urban,6.4
+600007,Chennai,Chennai,Tamil Nadu,1,13.089779,80.259419,urban,1.6
+600015,Chennai,Chennai,Tamil Nadu,1,13.023945,80.234972,urban,7.3
+600125,Chennai,Chennai,Tamil Nadu,1,12.963569,80.172347,urban,16.7
+600093,Chennai,Chennai,Tamil Nadu,1,13.042556,80.206389,urban,8.1
+600048,Chennai,Chengalpattu,Tamil Nadu,4,12.877852,80.054213,rural,32.4
+601205,Chennai,Thiruvallur,Tamil Nadu,4,13.407452,80.245124,rural,36.5
+641029,Coimbatore,Coimbatore,Tamil Nadu,2,11.066922,76.950437,urban,7.5
+641035,Coimbatore,Coimbatore,Tamil Nadu,2,11.058785,76.93056,urban,7.3
+641028,Coimbatore,Coimbatore,Tamil Nadu,2,11.002502,76.99637,urban,4.0
+641033,Coimbatore,Coimbatore,Tamil Nadu,2,11.01112,77.03619,urban,8.4
+641014,Coimbatore,Coimbatore,Tamil Nadu,2,11.02581,77.02456,urban,7.6
+641043,Coimbatore,Coimbatore,Tamil Nadu,2,11.01983,76.9516,urban,2.4
+641048,Coimbatore,Coimbatore,Tamil Nadu,2,11.086393,77.050999,urban,13.8
+641013,Coimbatore,Coimbatore,Tamil Nadu,2,11.02071,76.93631,urban,3.5
+641045,Coimbatore,Coimbatore,Tamil Nadu,2,11.0041,77.016995,urban,6.2
+641103,Coimbatore,Coimbatore,Tamil Nadu,2,11.014093,77.076322,urban,12.8
+641604,Coimbatore,Tiruppur,Tamil Nadu,4,11.085678,77.393426,rural,48.3
+642107,Coimbatore,Coimbatore,Tamil Nadu,4,10.6219,77.1485,rural,46.8
+638112,Erode,Erode,Tamil Nadu,3,11.255797,77.668996,urban,10.9
+638001,Erode,Erode,Tamil Nadu,3,11.376703,77.717673,urban,4.1
+638002,Erode,Erode,Tamil Nadu,3,11.316239,77.739594,urban,3.4
+638011,Erode,Erode,Tamil Nadu,3,11.337861,77.70715,urban,1.4
+638009,Erode,Erode,Tamil Nadu,3,11.317103,77.708276,urban,2.8
+638004,Erode,Erode,Tamil Nadu,3,11.355216,77.708616,urban,2.1
+638504,Erode,Erode,Tamil Nadu,4,11.676418,77.679349,rural,37.7
+636502,Erode,Salem,Tamil Nadu,4,11.709376,77.958524,rural,48.6
+641603,Tiruppur,Tiruppur,Tamil Nadu,3,11.123546,77.324288,urban,2.3
+641606,Tiruppur,Tiruppur,Tamil Nadu,3,11.088209,77.422445,urban,9.3
+641665,Tiruppur,Tiruppur,Tamil Nadu,3,11.02638,77.43015,urban,13.5
+638812,Tiruppur,Tiruppur,Tamil Nadu,3,11.20601,77.422127,urban,13.9
+641663,Tiruppur,Tiruppur,Tamil Nadu,3,11.047458,77.272315,urban,10.1
+641605,Tiruppur,Tiruppur,Tamil Nadu,3,11.038237,77.353399,urban,8.1
+641109,Tiruppur,Coimbatore,Tamil Nadu,4,10.990003,76.813854,rural,58.9
+642202,Tiruppur,Coimbatore,Tamil Nadu,4,10.7854,77.143,rural,42.0
+636013,Salem,Salem,Tamil Nadu,3,11.669874,78.029853,urban,13.1
+636106,Salem,Salem,Tamil Nadu,3,11.670054,78.27901,urban,14.1
+636001,Salem,Salem,Tamil Nadu,3,11.655933,78.1605,urban,1.2
+636005,Salem,Salem,Tamil Nadu,3,11.670913,78.111891,urban,4.3
+636308,Salem,Salem,Tamil Nadu,3,11.578086,78.068421,urban,12.7
+636030,Salem,Salem,Tamil Nadu,3,11.670339,78.061214,urban,9.7
+637201,Salem,Namakkal,Tamil Nadu,4,11.30152,77.945121,rural,45.7
+636903,Salem,Dharmapuri,Tamil Nadu,4,12.037593,78.484633,rural,55.6
+625016,Madurai,Madurai,Tamil Nadu,2,9.928686,78.095558,urban,2.7
+625021,Madurai,Madurai,Tamil Nadu,2,9.923612,78.007807,urban,12.3
+630612,Madurai,Sivaganga,Tamil Nadu,2,9.836667,78.193333,urban,13.1
+625104,Madurai,Madurai,Tamil Nadu,2,9.973984,78.194946,urban,9.6
+625201,Madurai,Madurai,Tamil Nadu,2,9.887092,78.203019,urban,10.3
+625022,Madurai,Madurai,Tamil Nadu,2,9.848154,78.109406,urban,9.2
+625014,Madurai,Madurai,Tamil Nadu,2,9.998987,78.141644,urban,8.0
+625020,Madurai,Madurai,Tamil Nadu,2,9.913484,78.223317,urban,11.5
+622403,Madurai,Pudukkottai,Tamil Nadu,4,10.237537,78.512956,rural,55.0
+626103,Madurai,Virudhunagar,Tamil Nadu,4,9.612646,77.842118,rural,46.6
+560027,Bengaluru,Bengaluru Urban,Karnataka,1,12.95935,77.595903,urban,1.3
+560002,Bengaluru,Bengaluru Urban,Karnataka,1,12.90251,77.62529,urban,8.4
+560082,Bengaluru,Bengaluru Urban,Karnataka,1,12.833533,77.511651,urban,17.4
+560500,Bengaluru,Bengaluru Urban,Karnataka,1,12.86332,77.658309,urban,14.0
+560080,Bengaluru,Bengaluru Urban,Karnataka,1,13.009323,77.576741,urban,4.6
+560006,Bengaluru,Bengaluru Urban,Karnataka,1,13.019237,77.588015,urban,5.5
+560005,Bengaluru,Bengaluru Urban,Karnataka,1,13.000722,77.616139,urban,4.4
+560097,Bengaluru,Bengaluru Urban,Karnataka,1,13.079368,77.559539,urban,12.6
+560104,Bengaluru,Bengaluru Urban,Karnataka,1,12.964979,77.538072,urban,5.7
+560076,Bengaluru,Bengaluru Urban,Karnataka,1,12.891455,77.597829,urban,8.8
+560026,Bengaluru,Bengaluru Urban,Karnataka,1,12.951908,77.540307,urban,5.7
+560100,Bengaluru,Bengaluru Urban,Karnataka,1,12.84007,77.663545,urban,16.5
+560093,Bengaluru,Bengaluru Urban,Karnataka,1,12.986139,77.652167,urban,7.0
+560058,Bengaluru,Bengaluru Urban,Karnataka,1,13.020583,77.51902,urban,9.5
+561203,Bengaluru,Bengaluru Rural,Karnataka,4,13.32456,77.499216,rural,40.6
+562135,Bengaluru,Bengaluru Rural,Karnataka,4,13.291039,77.776517,rural,41.0
+571311,Mysuru,Mysuru,Karnataka,2,12.193,76.666472,urban,12.2
+570025,Mysuru,Mysuru,Karnataka,2,12.283306,76.65875,urban,2.8
+570016,Mysuru,Mysuru,Karnataka,2,12.343042,76.623208,urban,5.1
+570019,Mysuru,Mysuru,Karnataka,2,12.314167,76.656556,urban,2.4
+570028,Mysuru,Mysuru,Karnataka,2,12.299361,76.701139,urban,6.6
+570034,Mysuru,Mysuru,Karnataka,2,12.270306,76.626111,urban,3.6
+571117,Mysuru,Chamarajanagara,Karnataka,4,11.959957,77.019362,rural,56.0
+571423,Mysuru,Mandya,Karnataka,4,12.76,76.43,rural,56.0
+500059,Hyderabad,Hyderabad,Telangana,1,17.356301,78.505112,urban,4.1
+500087,Hyderabad,Medchal Malkajgiri,Telangana,1,17.471079,78.483591,urban,9.0
+500086,Hyderabad,Ranga Reddy,Telangana,1,17.348608,78.377033,urban,12.8
+500100,Hyderabad,Medchal Malkajgiri,Telangana,1,17.553813,78.459217,urban,18.5
+501510,Hyderabad,Ranga Reddy,Telangana,1,17.240287,78.574169,urban,18.9
+500046,Hyderabad,Ranga Reddy,Telangana,1,17.455342,78.325743,urban,18.9
+500055,Hyderabad,Medchal Malkajgiri,Telangana,1,17.509497,78.449733,urban,14.0
+500066,Hyderabad,Hyderabad,Telangana,1,17.368344,78.470764,urban,3.2
+501513,Hyderabad,Medchal Malkajgiri,Telangana,1,17.317282,78.660454,urban,19.8
+500102,Hyderabad,Ranga Reddy,Telangana,1,17.367147,78.551365,urban,7.0
+500079,Hyderabad,Ranga Reddy,Telangana,1,17.33394,78.533594,urban,7.8
+500088,Hyderabad,Medchal Malkajgiri,Telangana,1,17.411887,78.648337,urban,17.0
+509320,Hyderabad,Nagarkurnool,Telangana,4,17.139743,78.385469,rural,30.0
+502334,Hyderabad,Medak,Telangana,4,17.823839,78.497755,rural,48.2
+521241,Vijayawada,Krishna,Andhra Pradesh,2,16.584213,80.560805,urban,12.6
+522240,Vijayawada,Guntur,Andhra Pradesh,2,16.459202,80.527647,urban,14.2
+522302,Vijayawada,Guntur,Andhra Pradesh,2,16.431272,80.617385,urban,9.4
+522004,Vijayawada,Guntur,Andhra Pradesh,2,16.497528,80.707935,urban,6.3
+520012,Vijayawada,Ntr,Andhra Pradesh,2,16.581399,80.619985,urban,8.6
+520002,Vijayawada,Ntr,Andhra Pradesh,2,16.511583,80.62674,urban,2.5
+521366,Vijayawada,Krishna,Andhra Pradesh,4,16.253861,81.140097,rural,59.5
+521263,Vijayawada,Krishna,Andhra Pradesh,4,16.443828,80.943717,rural,32.2
+682037,Kochi,Ernakulam,Kerala,2,10.008167,76.34425,urban,11.9
+682503,Kochi,Ernakulam,Kerala,2,10.019278,76.227417,urban,11.0
+688537,Kochi,Alappuzha,Kerala,2,9.829667,76.309667,urban,12.0
+682508,Kochi,Ernakulam,Kerala,2,9.993322,76.231979,urban,8.2
+682507,Kochi,Ernakulam,Kerala,2,9.923497,76.256879,urban,1.6
+682006,Kochi,Ernakulam,Kerala,2,9.91621,76.275483,urban,1.6
+682001,Kochi,Ernakulam,Kerala,2,9.965556,76.241417,urban,5.0
+682030,Kochi,Ernakulam,Kerala,2,10.018482,76.345753,urban,12.9
+680669,Kochi,Thrissur,Kerala,4,10.201556,76.198292,rural,31.2
+682316,Kochi,Ernakulam,Kerala,4,9.980401,76.535129,rural,29.6
+400098,Mumbai,Mumbai Suburban,Maharashtra,1,19.073268,72.86073,urban,2.1
+400005,Mumbai,Mumbai,Maharashtra,1,18.910328,72.813776,urban,19.1
+400063,Mumbai,Mumbai Suburban,Maharashtra,1,19.158803,72.851377,urban,10.3
+400068,Mumbai,Mumbai Suburban,Maharashtra,1,19.247967,72.860462,urban,19.9
+400026,Mumbai,Mumbai,Maharashtra,1,18.97316,72.814753,urban,12.8
+400710,Mumbai,Thane,Maharashtra,1,19.110056,73.0175,urban,15.1
+400052,Mumbai,Mumbai Suburban,Maharashtra,1,19.067976,72.836191,urban,4.6
+400079,Mumbai,Mumbai Suburban,Maharashtra,1,19.105659,72.922221,urban,6.0
+400604,Mumbai,Thane,Maharashtra,1,19.186056,72.957778,urban,15.3
+400084,Mumbai,Mumbai Suburban,Maharashtra,1,19.097937,72.904307,urban,4.0
+400028,Mumbai,Mumbai,Maharashtra,1,19.020867,72.839462,urban,6.9
+400056,Mumbai,Mumbai Suburban,Maharashtra,1,19.10395,72.84029,urban,5.6
+400032,Mumbai,Mumbai,Maharashtra,1,18.928453,72.828388,urban,16.6
+400608,Mumbai,Thane,Maharashtra,1,19.212553,72.975311,urban,18.7
+421505,Mumbai,Thane,Maharashtra,4,19.199155,73.205311,rural,37.1
+421311,Mumbai,Thane,Maharashtra,4,19.258129,73.059906,rural,28.2
+411039,Pune,Pune,Maharashtra,1,18.620333,73.848222,urban,11.2
+411071,Pune,Pune,Maharashtra,1,18.516702,73.772024,urban,9.3
+411031,Pune,Pune,Maharashtra,1,18.583793,73.842542,urban,7.3
+412401,Pune,Pune,Maharashtra,1,18.3677,73.77395,urban,19.2
+411073,Pune,Pune,Maharashtra,1,18.442955,73.844528,urban,8.7
+411027,Pune,Pune,Maharashtra,1,18.576639,73.811972,urban,8.1
+411008,Pune,Pune,Maharashtra,1,18.5395,73.818361,urban,4.9
+411014,Pune,Pune,Maharashtra,1,18.555506,73.925812,urban,8.0
+411013,Pune,Pune,Maharashtra,1,18.507744,73.917306,urban,6.2
+411062,Pune,Pune,Maharashtra,1,18.663383,73.790201,urban,17.6
+402306,Pune,Raigad,Maharashtra,4,18.130351,73.562624,rural,53.5
+412402,Pune,Pune,Maharashtra,4,18.866035,73.880763,rural,38.5
+440036,Nagpur,Nagpur,Maharashtra,2,21.109167,79.021917,urban,8.4
+440024,Nagpur,Nagpur,Maharashtra,2,21.122676,79.114208,urban,3.9
+441001,Nagpur,Nagpur,Maharashtra,2,21.227531,79.190083,urban,13.5
+441123,Nagpur,Nagpur,Maharashtra,2,21.211481,79.068608,urban,7.2
+440002,Nagpur,Nagpur,Maharashtra,2,21.155401,79.114064,urban,2.6
+440018,Nagpur,Nagpur,Maharashtra,2,21.151448,79.095578,urban,0.6
+442104,Nagpur,Wardha,Maharashtra,4,20.843902,78.685168,rural,54.1
+441210,Nagpur,Nagpur,Maharashtra,4,20.974664,79.556309,rural,52.2
+380027,Ahmedabad,Ahmadabad,Gujarat,1,23.063327,72.581808,urban,5.0
+380055,Ahmedabad,Ahmadabad,Gujarat,1,22.995413,72.528221,urban,5.1
+382480,Ahmedabad,Ahmadabad,Gujarat,1,23.074716,72.572032,urban,6.1
+380004,Ahmedabad,Ahmadabad,Gujarat,1,23.050635,72.591385,urban,4.0
+380060,Ahmedabad,Ahmadabad,Gujarat,1,23.099314,72.5127,urban,10.6
+382418,Ahmedabad,Ahmadabad,Gujarat,1,23.005161,72.653415,urban,8.7
+380015,Ahmedabad,Ahmadabad,Gujarat,1,23.027226,72.539429,urban,3.2
+380018,Ahmedabad,Ahmadabad,Gujarat,1,23.025874,72.624663,urban,5.6
+380051,Ahmedabad,Ahmadabad,Gujarat,1,23.004847,72.520865,urban,5.3
+380006,Ahmedabad,Ahmadabad,Gujarat,1,23.018508,72.569819,urban,0.2
+382735,Ahmedabad,Gandhinagar,Gujarat,4,23.355,72.421667,rural,40.2
+382021,Ahmedabad,Gandhinagar,Gujarat,4,23.234385,72.664066,rural,25.7
+395010,Surat,Surat,Gujarat,2,21.19232,72.870521,urban,4.9
+394405,Surat,Surat,Gujarat,2,21.232057,72.847926,urban,7.1
+395005,Surat,Surat,Gujarat,2,21.236805,72.777449,urban,9.2
+394270,Surat,Surat,Gujarat,2,21.164513,72.743094,urban,9.0
+395006,Surat,Surat,Gujarat,2,21.214583,72.852917,urban,5.5
+394130,Surat,Surat,Gujarat,2,21.282253,72.879889,urban,13.5
+396350,Surat,Navsari,Gujarat,4,20.8625,72.98875,rural,38.0
+394140,Surat,Surat,Gujarat,4,21.271209,73.082205,rural,28.5
+302037,Jaipur,Jaipur,Rajasthan,2,26.91925,75.719639,urban,7.1
+303121,Jaipur,Jaipur,Rajasthan,2,26.91925,75.719639,urban,7.1
+302002,Jaipur,Jaipur,Rajasthan,2,26.927596,75.827828,urban,4.2
+302047,Jaipur,Jaipur,Rajasthan,2,26.84961,75.76349,urban,7.2
+302029,Jaipur,Jaipur,Rajasthan,2,26.808986,75.766507,urban,11.5
+302017,Jaipur,Jaipur,Rajasthan,2,26.860051,75.818135,urban,6.2
+302018,Jaipur,Jaipur,Rajasthan,2,26.847222,75.793333,urban,7.0
+302049,Jaipur,Jaipur,Rajasthan,2,26.917791,75.803439,urban,1.6
+303904,Jaipur,Jaipur,Rajasthan,4,26.729378,75.677923,rural,23.0
+332603,Jaipur,Sikar,Rajasthan,4,27.354964,75.620655,rural,52.2
+110047,Delhi,South,Delhi,1,28.463704,77.135418,urban,17.8
+110061,Delhi,New Delhi,Delhi,1,28.536425,77.05081,urban,17.6
+110022,Delhi,New Delhi,Delhi,1,28.563368,77.173068,urban,6.3
+110094,Delhi,North East,Delhi,1,28.696148,77.29725,urban,12.8
+110048,Delhi,South East,Delhi,1,28.541769,77.23887,urban,8.1
+110028,Delhi,New Delhi,Delhi,1,28.631321,77.136884,urban,7.5
+110066,Delhi,New Delhi,Delhi,1,28.566221,77.182494,urban,5.6
+110007,Delhi,North,Delhi,1,28.67245,77.205401,urban,7.0
+110055,Delhi,Central,Delhi,1,28.63791,77.199383,urban,3.3
+110034,Delhi,North West,Delhi,1,28.695147,77.137484,urban,11.8
+110018,Delhi,West,Delhi,1,28.645743,77.100828,urban,11.4
+110068,Delhi,South,Delhi,1,28.501222,77.200306,urban,12.1
+110053,Delhi,North East,Delhi,1,28.690758,77.273639,urban,10.9
+110074,Delhi,South,Delhi,1,28.497719,77.187367,urban,12.7
+110043,Delhi,West,Delhi,4,28.600538,76.985396,rural,22.0
+110081,Delhi,North West,Delhi,4,28.734917,77.005556,rural,24.3
+226004,Lucknow,Lucknow,Uttar Pradesh,2,26.847567,80.925934,urban,2.4
+226303,Lucknow,Lucknow,Uttar Pradesh,2,26.839756,80.946968,urban,1.2
+226013,Lucknow,Lucknow,Uttar Pradesh,2,26.904179,80.926594,urban,6.5
+226021,Lucknow,Lucknow,Uttar Pradesh,2,26.907681,80.950298,urban,6.4
+226015,Lucknow,Lucknow,Uttar Pradesh,2,26.895139,80.983583,urban,6.0
+226029,Lucknow,Lucknow,Uttar Pradesh,2,26.78161,80.95851,urban,7.7
+226009,Lucknow,Lucknow,Uttar Pradesh,2,26.807444,80.912113,urban,6.0
+226014,Lucknow,Lucknow,Uttar Pradesh,2,26.7445,80.938861,urban,11.8
+209881,Lucknow,Unnao,Uttar Pradesh,4,26.829495,80.616842,rural,33.1
+225201,Lucknow,Barabanki,Uttar Pradesh,4,26.969408,81.408271,rural,47.3
+208009,Kanpur,Kanpur Nagar,Uttar Pradesh,3,26.465694,80.271208,urban,6.1
+208006,Kanpur,Kanpur Nagar,Uttar Pradesh,3,26.461125,80.326389,urban,1.3
+208012,Kanpur,Kanpur Nagar,Uttar Pradesh,3,26.471979,80.312377,urban,3.0
+208011,Kanpur,Kanpur Nagar,Uttar Pradesh,3,26.43452,80.331651,urban,1.7
+208020,Kanpur,Kanpur Nagar,Uttar Pradesh,3,26.471813,80.287447,urban,4.9
+209204,Kanpur,Kanpur Dehat,Uttar Pradesh,4,26.614133,80.029438,rural,35.0
+209821,Kanpur,Unnao,Uttar Pradesh,4,26.457881,80.911637,rural,57.9
+452013,Indore,Indore,Madhya Pradesh,2,22.669361,75.8135,urban,7.4
+452011,Indore,Indore,Madhya Pradesh,2,22.741125,75.884083,urban,3.4
+453556,Indore,Indore,Madhya Pradesh,2,22.707806,75.879167,urban,2.4
+452014,Indore,Indore,Madhya Pradesh,2,22.698972,75.8575,urban,2.4
+452001,Indore,Indore,Madhya Pradesh,2,22.714644,75.873111,urban,1.5
+453555,Indore,Indore,Madhya Pradesh,2,22.707806,75.879167,urban,2.4
+452002,Indore,Indore,Madhya Pradesh,2,22.71175,75.84875,urban,1.5
+453661,Indore,Indore,Madhya Pradesh,4,22.566241,75.706281,rural,23.3
+453771,Indore,Indore,Madhya Pradesh,4,22.871282,75.998103,rural,22.0
+462016,Bhopal,Bhopal,Madhya Pradesh,2,23.221014,77.418243,urban,4.4
+462100,Bhopal,Bhopal,Madhya Pradesh,2,23.28851,77.39417,urban,3.6
+462045,Bhopal,Bhopal,Madhya Pradesh,2,23.25,77.44,urban,3.3
+462039,Bhopal,Bhopal,Madhya Pradesh,2,23.191806,77.432667,urban,7.9
+462037,Bhopal,Bhopal,Madhya Pradesh,2,23.301389,77.424194,urban,4.8
+466115,Bhopal,Sehore,Madhya Pradesh,4,22.995459,77.039056,rural,48.0
+466446,Bhopal,Sehore,Madhya Pradesh,4,22.836601,77.445562,rural,47.2
+711202,Kolkata,Howrah,West Bengal,1,22.629042,88.352681,urban,6.6
+700033,Kolkata,Kolkata,West Bengal,1,22.504102,88.346491,urban,7.5
+700066,Kolkata,Kolkata,West Bengal,1,22.572778,88.3475,urban,1.3
+700019,Kolkata,Kolkata,West Bengal,1,22.526569,88.362644,urban,4.8
+700078,Kolkata,Kolkata,West Bengal,1,22.507619,88.383839,urban,7.4
+700100,Kolkata,Kolkata,West Bengal,1,22.525473,88.395102,urban,6.1
+700058,Kolkata,24 Paraganas North,West Bengal,1,22.685,88.37,urban,12.8
+711105,Kolkata,Howrah,West Bengal,1,22.599662,88.314234,urban,5.7
+711106,Kolkata,Howrah,West Bengal,1,22.602737,88.340003,urban,4.2
+700157,Kolkata,24 Paraganas North,West Bengal,1,22.483335,88.356924,urban,9.6
+743290,Kolkata,24 Paraganas North,West Bengal,4,22.9929,88.698117,rural,58.4
+743292,Kolkata,24 Paraganas North,West Bengal,4,22.683668,88.903045,rural,57.2
+800004,Patna,Patna,Bihar,3,25.618861,85.159231,urban,3.7
+800032,Patna,Patna,Bihar,3,25.583113,85.118317,urban,2.3
+800015,Patna,Patna,Bihar,3,25.582278,85.043628,urban,9.7
+844117,Patna,Vaishali,Bihar,3,25.691639,85.211333,urban,13.4
+803202,Patna,Patna,Bihar,3,25.580868,85.173952,urban,3.6
+800028,Patna,Patna,Bihar,3,25.607941,85.117607,urban,3.0
+844126,Patna,Vaishali,Bihar,4,25.773294,85.430257,rural,35.5
+844502,Patna,Vaishali,Bihar,4,25.686262,85.312555,rural,20.3
+751015,Bhubaneswar,Khordha,Odisha,2,20.292333,85.808389,urban,1.5
+753011,Bhubaneswar,Cuttack,Odisha,2,20.402992,85.906976,urban,14.6
+751004,Bhubaneswar,Khordha,Odisha,2,20.299694,85.838528,urban,1.9
+751009,Bhubaneswar,Khordha,Odisha,2,20.233543,85.762243,urban,9.5
+751003,Bhubaneswar,Khordha,Odisha,2,20.287519,85.77999,urban,4.4
+752045,Bhubaneswar,Puri,Odisha,4,19.940499,85.902014,rural,40.9
+754109,Bhubaneswar,Jagatsinghapur,Odisha,4,20.158964,86.165399,rural,39.3

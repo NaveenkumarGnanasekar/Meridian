@@ -1,0 +1,29 @@
+PASS all 260 pincodes exist in the India Post directory              260/260
+PASS pincode state matches the directory                             260/260
+PASS coordinates inside India bounds                               
+PASS pincodes unique, 6 digits                                     
+PASS branches.pincode all in pincodes table                        
+PASS customers.pincode all in pincodes table                       
+PASS leads.pincode all in pincodes table                           
+PASS customers are served by a branch within 150 km (99%)            median 2.2 km, p90 10.3 km, max 164 km
+PASS leads created 2024-01-01 .. 2026-09-30                        
+PASS loans disbursed on or before 2026-11-30                       
+PASS no installment paid before its due date                       
+PASS no payment dated after data end                               
+PASS stage timestamps never go backwards within a lead               0 leads out of order
+PASS loan rates between 8% and 30%                                   9.29-25.11
+PASS loan amounts within product limits                            
+PASS loan tenures within product limits                            
+PASS customer age 21-65 at onboarding                                21-65
+PASS mobiles are 10 digits starting 6-9                            
+PASS customer ids unique; no negative money                        
+PASS every disbursed lead has exactly one loan and vice versa      
+PASS won quotes have a loan; lost quotes do not                    
+PASS duplicate leads point to an earlier lead                      
+PASS no nulls in key columns of leads                              
+PASS no nulls in key columns of loans                              
+PASS no nulls in key columns of customers                          
+PASS lead conversion beats the source-only baseline on later months  baseline AUC 0.546; creation-time features: AUC 0.653, top-10% lift 1.8x; + first-response time: AUC 0.727, top-10% lift 1.9x
+PASS cross-sell propensity is learnable on later offers              AUC 0.626 (recency-only baseline 0.424); 6120 train / 3191 test offers
+
+27/27 checks passed
