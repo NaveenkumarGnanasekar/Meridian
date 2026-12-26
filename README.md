@@ -26,6 +26,11 @@ React + TypeScript · FastAPI · PostgreSQL + PostGIS · Redis · Docker Compose
 | `data/` | Shared synthetic dataset and its generator |
 | `docs/` | Architecture, API contracts, data dictionary |
 
+## Meridian_architecture
+
+<img width="3840" height="2160" alt="meridian_architecture" src="https://github.com/user-attachments/assets/9c47564c-a333-4d6f-b6ea-85696187f0be" />
+
+
 ## Quick start
 
 You need Git, Docker with Compose, Python 3.10+ and Node.js (CI uses Python 3.11 and Node 20). Run commands from the project root.
